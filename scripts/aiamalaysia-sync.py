@@ -170,6 +170,9 @@ def ensure_verified_build(commit):
     row = release_for(commit)
     if f"ATGV shell verified source: {commit}." in str(row.get("body", "")) and not row.get("prerelease"):
         return
+    # A retired informational workflow cannot provide new build evidence.
+    # Only source commits reachable before the migration may use historical CI.
+    ancestor(SOURCE, commit, "cd1a62393b07314b3a83d7fcc0ab91751c7d9365")
     # Historical releases may still be backed by their original successful CI.
     data = api("source", f"repos/{SOURCE_REPO}/actions/workflows/release-library-source.yml/runs?branch=main&head_sha={commit}&status=success&per_page=30")
     if not any(run.get("head_sha") == commit and run.get("event") in ("push", "workflow_dispatch")
