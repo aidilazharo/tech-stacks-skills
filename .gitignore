@@ -21,3 +21,7 @@ __pycache__/
 *.pyc
 *.tmp
 *.bak
+
+# Verified server build artifacts; never stage as Library source.
+/release/local/
+/release/.atgv-local-*/
