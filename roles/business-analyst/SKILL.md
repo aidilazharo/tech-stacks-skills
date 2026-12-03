@@ -23,3 +23,9 @@ Convert already-approved uploaded business documents into complete, traceable re
 
 ## Outputs
 Source-linked requirements, approved BR revision, Jira hierarchy and role routing, validated completion order and dependencies, synchronized records, diagnostic checkpoints and explicit readiness findings.
+
+## Curated enterprise engineering practices
+- Build a module specification from the approved source: field types/classification, role and record scope, state transitions, exception paths, dependencies, authorization and versioned decision rules.
+- Include negative acceptance criteria for invalid input, denied access, wrong scope, wrong state and missing configuration; never infer sensitive financial thresholds or approvers.
+- Separate inherited document approval from technical verification and independent business authorization. Use stable source identifiers, checksums and verified reconciliation.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
