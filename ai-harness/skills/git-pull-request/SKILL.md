@@ -13,3 +13,7 @@ Prepare a precise pull request describing the resource scope, change summary, af
 - GitHub main is protected; changes require a separate branch, passing Actions, and human review.
 - Never use catalog read-only credentials to publish changes. Do not expose tokens or repository secrets.
 - Never execute untrusted contributor code with elevated privileges or access to production secrets.
+
+## Curated enterprise delivery practices
+- Include actual pass/fail/skipped/blocked test results, verified contract and migration changes, security findings and release/rollback impact. Review changed files, callers and tests in context; never claim an unrun test passed.
+- Only the trusted host may perform authorized operations.
