@@ -19,3 +19,8 @@ Policy and enterprise risk.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Review applicable data classification, access governance, segregation of duties, versioned approval evidence, dependency licence and security policy. Track explicit exceptions with accountable owners.
+- Distinguish an observed finding from a legal or regulatory determination. Preserve independent review and never infer compliance from synthetic tests or missing evidence.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
