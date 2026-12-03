@@ -19,3 +19,8 @@ Implementation guidance and independent review.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Review code in context, callers, tests, contract parity, access controls, migration safety, design consistency and simplicity. Record severity, location, evidence and actionable remediation.
+- Encourage small logical reversible changes and relevant tests, separate refactors/dependency updates, verify runner discovery and enforce project-approved gates.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
