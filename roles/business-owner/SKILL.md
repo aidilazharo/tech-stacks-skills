@@ -19,3 +19,8 @@ Business decision ownership.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Record business thresholds, data classifications, authorization scopes, exceptions, versioned decision rules and independent approvers from verified policy. Preserve in-flight approval snapshots and segregation of duties.
+- Distinguish approval inherited from the uploaded BR from separate material business decisions, financial authorization and technical approval; never fabricate evidence.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
