@@ -91,5 +91,11 @@
     "distribution": "git-tracked",
     "projectSpecificFiles": "remain-in-project",
     "allowRemoteExecution": false
+  },
+  "rolePersonas": {
+    "manifest": "roles/personas.json",
+    "schema": 1,
+    "version": "1.0.0",
+    "policy": "reference-only; host-enforced permissions and approvals"
   }
 }
