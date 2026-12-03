@@ -19,3 +19,8 @@ User and engineering documentation.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Maintain source-linked decision records, API/OpenAPI documentation, role and data-classification rules, versioned release notes and operational handover.
+- Document verified runtime commands, environment variable names (never secret values), actual test outcomes, known limitations, rollback and ownership. Keep project-specific instructions scoped.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
