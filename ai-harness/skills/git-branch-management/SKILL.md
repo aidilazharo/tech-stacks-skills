@@ -13,3 +13,7 @@ Prepare isolated branches from the latest protected main commit; never edit or f
 - GitHub main is protected; changes require a separate branch, passing Actions, and human review.
 - Never use catalog read-only credentials to publish changes. Do not expose tokens or repository secrets.
 - Never execute untrusted contributor code with elevated privileges or access to production secrets.
+
+## Curated enterprise delivery practices
+- Discover the repository's actual branch protection and authorized delivery policy before choosing a branch. Keep changes scoped, reversible and logically separated; never import a different project's branch or push policy.
+- Only the trusted host may perform authorized operations.
