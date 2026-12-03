@@ -1,8 +1,9 @@
-# ATGV SDLC Library v0.0.11
+# ATGV SDLC Library v0.0.12
 
-- Add Windows x64 offline dependency package builder for React, Angular, NestJS, .NET and Spring Boot.
-- Include per-stack installed-module inventories and SHA-256 checksums; add a local package importer and Windows artifact workflow.
-- Preserve the source catalog size limit and existing stack manifests. Host runtimes and optional browser binaries remain separate prerequisites.
-- Package publication and Windows build/test verification are pending; no dependency binaries are committed in this source revision.
+## Changes
 
-- Restore online dependency provisioning through ATGV; Windows offline archives are no longer required. Existing verified local packages can be reused.
+- Enhance all 18 personas and role skills with provider-neutral enterprise engineering practices from the Tech Cockpit instruction and skill audit.
+- Consolidate the 15 reviewed Claude skill topics into existing role guidance, the shared enterprise engineering reference and 11 existing AI Harness specialist skills (API contracts, TDD, test diagnostics and Git delivery).
+- Strengthen source traceability, data classification, RBAC and independent approvals, multi-application discovery, mock isolation, safe migrations and synchronization, accessible UI, negative tests, dependency/security review and evidence-based release handover.
+- Preserve project-specific policies and host-enforced approval and permission boundaries. No project credentials, proprietary design assets, copied executable scripts, or fixed Tech Cockpit runtime/coverage rules are imported.
+- Source-only guidance update; no extension runtime, stack scaffolds or deployment changed. Full Library CI and live extension activation are not yet verified.
