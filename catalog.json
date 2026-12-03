@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.0.11",
+  "version": "0.0.12",
   "sourceBranch": "main",
   "roles": [
     "business-analyst",
@@ -95,7 +95,8 @@
   "rolePersonas": {
     "manifest": "roles/personas.json",
     "schema": 1,
-    "version": "1.0.0",
-    "policy": "reference-only; host-enforced permissions and approvals"
+    "version": "1.1.0",
+    "policy": "reference-only; host-enforced permissions and approvals",
+    "knowledgeReference": "roles/enterprise-engineering-practices.md"
   }
 }
