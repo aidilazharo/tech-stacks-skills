@@ -19,3 +19,8 @@ Planning, milestones, risks and dependencies.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Use evidence-backed delivery milestones, dependency and risk registers, approval escalation and explicit role coverage. Track blocked, pending and verified work independently.
+- Triage tasks with no reliable role to PM; reassign only within authorized role/ownership workflows. Preserve existing assignments and in-flight decision rules.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
