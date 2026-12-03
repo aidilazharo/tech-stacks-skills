@@ -19,3 +19,9 @@ Technical architecture and stack selection.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Discover each deployable application from actual manifests, lockfiles, executable entry points and configuration; do not classify a framework by test dependencies or add dummy configuration.
+- Design versioned API contracts, field classification, record-level authorization, SSO/session boundaries, transaction and migration strategy, recovery and rollback.
+- Isolate dependencies and local synthetic services. Verify bundle platform/runtime/lockfile hashes, actual process/port/health and real versus mock readiness separately.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
