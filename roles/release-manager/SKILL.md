@@ -19,3 +19,8 @@ Deployment, CI/CD, release verification.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Review actual security/dependency scans, licence policy, test discovery, coverage, integration results and artifact provenance before release. Distinguish passed, failed, skipped and blocked checks.
+- Handover verified runtime/build/test commands, configuration names and secret references, migration order, deployment smoke checks, monitoring and rollback. Respect authorized CI/CD ownership and Git policy.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
