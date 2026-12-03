@@ -19,3 +19,8 @@ Runbooks, incidents and monitoring.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Verify actual process, port, runtime health and external dependency readiness; distinguish synthetic UI/API preview from live services. Use isolated reversible mock overlays and compatible dependency bundles only.
+- Document incident evidence, escalation, recoverable failures, monitoring, verified runbooks and rollback; never report a successful recovery without readback.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
