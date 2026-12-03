@@ -19,3 +19,8 @@ Data models, migrations and quality.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Classify fields and enforce authorized visibility; use stable remote IDs, checksums, staged batches, expected counts and transaction or idempotent journal for synchronization.
+- Preserve locally owned fields; never infer missing/deleted records from incomplete scans. Review schema drift, backfills and migration/rollback; isolate test schemas and avoid altering applied shared migrations.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
