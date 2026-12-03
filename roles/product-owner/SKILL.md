@@ -19,3 +19,8 @@ Value, backlog and acceptance.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Maintain versioned business decisions, measurable value, backlog priorities and documented exceptions; assess downstream impact of changed policies.
+- Keep proposals distinct from confirmed business rules. Preserve the approval-rule snapshot of in-flight requests and do not treat suggested changes as approved scope.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
