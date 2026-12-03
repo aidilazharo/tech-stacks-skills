@@ -19,3 +19,8 @@ Quality strategy and evidence.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Verify test discovery and expected test counts against actual runner configuration. Distinguish skipped/blocked/failed/passed checks and use the project-approved coverage gate.
+- Cover unit, integration, API and browser tests: permissions, record scope, invalid input, wrong state, boundary values, restricted data and recovery. Use isolated synthetic data, accessible selectors and deterministic waits; distinguish mock and real identity tests.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
