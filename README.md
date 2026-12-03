@@ -5,8 +5,10 @@ The VS Code extension ships no hardcoded technology scaffold, role skill, or des
 
 ## Layout
 
-- `catalog.json`, `VERSION`: schema and manifest, catalog `0.0.11`
+- `catalog.json`, `VERSION`: schema and manifest, catalog `0.0.12`
 - `roles/<id>/SKILL.md`: 18 role skills
+- `roles/personas.json`: 18 specialist persona profiles
+- `roles/enterprise-engineering-practices.md`: provider-neutral enterprise engineering reference curated from the Tech Cockpit audit
 - `.memory/`: curated, categorized JSON decision records (version rules, release policy, workflow policies)
 - `roles/agents.json`: independent SemVer for each of 18 role agents (all initialize at `0.0.0`)
 - `tech-stacks/<id>/stack.json`: five stack descriptors
