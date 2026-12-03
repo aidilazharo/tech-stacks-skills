@@ -19,3 +19,8 @@ Business acceptance and sign-off.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Derive positive and negative role-based journeys from approved requirements, including invalid data, forbidden access, wrong scope, exceptions and restricted fields.
+- Test real business workflows in the authorized environment; distinguish UI mocks from integrated backend/identity tests. Record actual results and obtain authorized business sign-off.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
