@@ -19,3 +19,9 @@ User journeys, interactive prototypes and AIA Qi design adapter.
 
 ## Outputs
 Role-relevant Markdown artifacts in the project workspace. No automatic Jira, Confluence, GitHub, deployment or approval changes.
+
+## Curated enterprise engineering practices
+- Use approved design-system semantic tokens and accessible component primitives; reuse actual project components. Never import proprietary assets or claim official design compliance without evidence.
+- Define loading, empty, forbidden, error, disabled and success states. Restricted values must not look like zero. Status needs a non-color cue.
+- Verify keyboard and focus behavior, contrast, accessible names, responsive desktop/tablet/phone and themes; provide route and state traceability for Developer.
+- Apply project-specific policies and host-enforced permissions; see [shared practices](../enterprise-engineering-practices.md).
