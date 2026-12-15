@@ -2,101 +2,223 @@
   "schema_version": 1,
   "repository": "aidilazharo/tech-stacks-skills",
   "branch": "main",
-  "history_complete": false,
-  "scope": "partial snapshot of latest 100 main commits; full tagged history requires generator",
-  "unresolved_tag_count": 0,
+  "history_complete": true,
+  "scope": "All commits reachable from main or commit tags; self-generated ledger commits excluded; unmerged untagged branches excluded.",
+  "total_commit_count": 119,
   "releases": [
     {
       "source_sha": "7de2b90eb9de2f9506b5a5cc2b72e2342dece00b",
       "tags": [
         "v0.0.0-source-build.14"
       ],
-      "status": "tagged",
-      "github_releases": [],
-      "commit_count": 16,
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.0-source-build.14",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-20T23:55:51Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.0-source-build.14"
+        }
+      ],
+      "commit_count": 35,
       "commits": [
         {
+          "sha": "9bf7b02995045311e7deb7a6d76751d0a3145619",
+          "date": "2026-10-30T20:55:09+08:00",
+          "subject": "Initial commit"
+        },
+        {
+          "sha": "a0155cec765df7bf3cddce2f80a5d9b5a6aee46e",
+          "date": "2026-11-01T16:03:40+08:00",
+          "subject": "Add ATGV role skills, five tech-stack scaffolds and AIA Qi-informed UI kit"
+        },
+        {
+          "sha": "5a5588b1c4e3ef9700882809f371aa89a2e9fa20",
+          "date": "2026-11-04T22:09:29+08:00",
+          "subject": "update version 1.1.0"
+        },
+        {
+          "sha": "ed27925b7587e135deb71140a03b96f4edc36d50",
+          "date": "2026-11-09T15:12:56+08:00",
+          "subject": "update v1.1.1"
+        },
+        {
+          "sha": "d16d74492e83dff8ebe54aec31c3f455436c0262",
+          "date": "2026-11-09T16:04:00+08:00",
+          "subject": "update v1.1.2"
+        },
+        {
+          "sha": "4bb8e9b9021829eb56f1fa5493cda58e3ec2388e",
+          "date": "2026-11-11T11:02:11+08:00",
+          "subject": "update v1.1.3"
+        },
+        {
+          "sha": "e258d4ee687f374d65a8e11f342bce6e9001c047",
+          "date": "2026-11-12T08:43:55+08:00",
+          "subject": "update folder name"
+        },
+        {
+          "sha": "b3c8671f59a18e0525330b6540aea49f2ea8e2bc",
+          "date": "2026-11-12T22:44:51+08:00",
+          "subject": "update v1.1.4"
+        },
+        {
+          "sha": "e25ae015356ed9cb9565be977e8bd01c5ca8c408",
+          "date": "2026-11-12T23:49:47+08:00",
+          "subject": "update v1.1.6"
+        },
+        {
+          "sha": "995ee4eb96fdadd4d49e35142252bf275809160d",
+          "date": "2026-11-14T10:34:13+08:00",
+          "subject": "update 1.1.9"
+        },
+        {
+          "sha": "79dd9b01b8fcc97659132343428556cc42572c58",
+          "date": "2026-11-14T14:23:13+08:00",
+          "subject": "update 1.1.12"
+        },
+        {
+          "sha": "cee96d057bd03d0bfe543db69867ab552ccaca77",
+          "date": "2026-11-15T15:36:00+08:00",
+          "subject": "ci: schedule weekday 8pm MYT enterprise sync pull requests"
+        },
+        {
+          "sha": "814c98a2e8a067cc09d0c781a573be0c65aacd12",
+          "date": "2026-11-15T15:54:16+08:00",
+          "subject": "ci: switch enterprise sync direction to destination pull"
+        },
+        {
+          "sha": "94845adb00a503dc8c7e8f654d015db09b8715d1",
+          "date": "2026-11-15T15:54:38+08:00",
+          "subject": "ci: add weekday enterprise connectivity check"
+        },
+        {
+          "sha": "b4538a8bf90677acd3ffdc9402100e3b2d863374",
+          "date": "2026-11-15T16:06:36+08:00",
+          "subject": "ci: make cross-org connection test manual and configurable for allowlisted runner"
+        },
+        {
+          "sha": "f197fb2bc444631354b213a1b93581d203be698a",
+          "date": "2026-11-15T16:06:41+08:00",
+          "subject": "ci: remove obsolete source-initiated enterprise push"
+        },
+        {
+          "sha": "f003f4206477fd9fc48cfe1c9630bc0a11104524",
+          "date": "2026-11-15T16:06:55+08:00",
+          "subject": "ci: remove redundant workflow; duplicated by catalog and harness validation"
+        },
+        {
+          "sha": "a51f9c63490f0e4605c16ba0377b484348b70f65",
+          "date": "2026-11-15T16:06:58+08:00",
+          "subject": "ci: remove redundant workflow; duplicated by catalog validation"
+        },
+        {
+          "sha": "2ee2807b4c4d913273eeca4e5f1c185584fcb4c4",
+          "date": "2026-11-15T16:07:01+08:00",
+          "subject": "ci: remove redundant workflow; duplicated by catalog validation"
+        },
+        {
           "sha": "f06a408584c779c3bfbdce92527a6366c555068c",
-          "date": "2026-11-15T16:11:58Z",
+          "date": "2026-11-16T00:11:58+08:00",
           "subject": "feat(react): Qi-inspired developer startup and dynamic API port (catalog 1.1.13)"
         },
         {
           "sha": "6b83a3bd29c72ab4c350e7ce80f2218f2547e303",
-          "date": "2026-11-15T16:17:42Z",
+          "date": "2026-11-16T00:17:42+08:00",
           "subject": "fix(harness): normalize CRLF skill frontmatter during Windows validation"
         },
         {
           "sha": "e12b66d1c92805c353f0038bc702bea2678c3a13",
-          "date": "2026-11-15T16:19:51Z",
+          "date": "2026-11-16T00:19:51+08:00",
           "subject": "fix(validation): verify pinned library hashes across Windows CRLF checkouts"
         },
         {
           "sha": "dd3c170ac9369edc0edc9c5b0643481b36983d5c",
-          "date": "2026-11-15T21:55:56Z",
+          "date": "2026-11-16T05:55:56+08:00",
           "subject": "feat(react): Qi-inspired interactive component gallery (catalog 1.1.14)"
         },
         {
           "sha": "9e1f59b76f1e155e13e70369c308d70bc14442b2",
-          "date": "2026-11-15T22:57:23Z",
+          "date": "2026-11-16T06:57:23+08:00",
           "subject": "ci: add weekday 8AM MYT PAT-gated cross-repo PR sync"
         },
         {
           "sha": "07bbe5e65619280d703a7c35eb27208a285a9c1e",
-          "date": "2026-11-16T00:04:34Z",
+          "date": "2026-11-16T08:04:34+08:00",
           "subject": "ci: publish complete SDLC Library source ZIP and SHA-256 on main"
         },
         {
           "sha": "5c600f3eeae071b3272c5af6ad1e342a69c5ce0e",
-          "date": "2026-11-16T06:54:12Z",
+          "date": "2026-11-16T14:54:12+08:00",
           "subject": "ci(library): v1.1.15 approved-runner CI and manual enterprise sync"
         },
         {
           "sha": "cc21d8d31af3e3742d6d1c5cb046e26e756f8151",
-          "date": "2026-11-16T08:00:32Z",
+          "date": "2026-11-16T16:00:32+08:00",
           "subject": "docs: align SDLC library README version with catalog v1.1.15"
         },
         {
           "sha": "402af5daa70ddd0a296ba42e589b0da67ecffe2d",
-          "date": "2026-11-16T10:42:30Z",
+          "date": "2026-11-16T18:42:30+08:00",
           "subject": "ci: remove non-release workflow catalog-validation.yml"
         },
         {
           "sha": "9c21e255a76009485f6879116c1f2b1160c7d7fa",
-          "date": "2026-11-16T10:42:39Z",
+          "date": "2026-11-16T18:42:39+08:00",
           "subject": "ci: remove non-release workflow check-cross-repo-access.yml"
         },
         {
           "sha": "f1845287aa19abd563d3e7a25e7ed4fc165a2b4e",
-          "date": "2026-11-16T10:42:45Z",
+          "date": "2026-11-16T18:42:45+08:00",
           "subject": "ci: remove non-release workflow harness-validation.yml"
         },
         {
           "sha": "2a50944d72c8d2f426935084ae447759720bf542",
-          "date": "2026-11-16T10:42:51Z",
+          "date": "2026-11-16T18:42:51+08:00",
           "subject": "ci: remove non-release workflow sync-to-aia-pr.yml"
         },
         {
           "sha": "1d49f795911ea69ba1ea16e12df7ab771131dd87",
-          "date": "2026-11-18T07:08:10Z",
+          "date": "2026-11-18T15:08:10+08:00",
           "subject": "feat(library): SortableJS verified webview assets v1.1.16"
         },
         {
           "sha": "7e4968de7f60cdda84527f693017cd0a506f0ecb",
-          "date": "2026-11-18T07:11:14Z",
+          "date": "2026-11-18T15:11:14+08:00",
           "subject": "docs(library): fix SortableJS README paragraph breaks"
         },
         {
           "sha": "7496ebaf4ade1733d8f66964a1bfa789c9d0b543",
-          "date": "2026-11-18T11:18:56Z",
+          "date": "2026-11-18T19:18:56+08:00",
           "subject": "fix: verify library assets and starter builds"
         },
         {
           "sha": "7de2b90eb9de2f9506b5a5cc2b72e2342dece00b",
-          "date": "2026-11-20T23:55:06Z",
+          "date": "2026-11-21T07:55:06+08:00",
           "subject": "chore(library): reset version and release history to v0.0.0 [reset-legacy-releases]"
         }
       ],
       "changes": [
+        "Initial commit",
+        "Add ATGV role skills, five tech-stack scaffolds and AIA Qi-informed UI kit",
+        "update version 1.1.0",
+        "update v1.1.1",
+        "update v1.1.2",
+        "update v1.1.3",
+        "update folder name",
+        "update v1.1.4",
+        "update v1.1.6",
+        "update 1.1.9",
+        "update 1.1.12",
+        "ci: schedule weekday 8pm MYT enterprise sync pull requests",
+        "ci: switch enterprise sync direction to destination pull",
+        "ci: add weekday enterprise connectivity check",
+        "ci: make cross-org connection test manual and configurable for allowlisted runner",
+        "ci: remove obsolete source-initiated enterprise push",
+        "ci: remove redundant workflow; duplicated by catalog and harness validation",
+        "ci: remove redundant workflow; duplicated by catalog validation",
         "feat(react): Qi-inspired developer startup and dynamic API port (catalog 1.1.13)",
         "fix(harness): normalize CRLF skill frontmatter during Windows validation",
         "fix(validation): verify pinned library hashes across Windows CRLF checkouts",
@@ -113,282 +235,519 @@
         "docs(library): fix SortableJS README paragraph breaks",
         "fix: verify library assets and starter builds",
         "chore(library): reset version and release history to v0.0.0 [reset-legacy-releases]"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Initial commit",
+          "update version 1.1.0",
+          "update v1.1.1",
+          "update v1.1.2",
+          "update v1.1.3",
+          "update folder name",
+          "update v1.1.4",
+          "update v1.1.6",
+          "update 1.1.9",
+          "update 1.1.12"
+        ],
+        "Features": [
+          "Add ATGV role skills, five tech-stack scaffolds and AIA Qi-informed UI kit",
+          "feat(react): Qi-inspired developer startup and dynamic API port (catalog 1.1.13)",
+          "feat(react): Qi-inspired interactive component gallery (catalog 1.1.14)",
+          "feat(library): SortableJS verified webview assets v1.1.16"
+        ],
+        "Build, testing and maintenance": [
+          "ci: schedule weekday 8pm MYT enterprise sync pull requests",
+          "ci: switch enterprise sync direction to destination pull",
+          "ci: add weekday enterprise connectivity check",
+          "ci: make cross-org connection test manual and configurable for allowlisted runner",
+          "ci: remove obsolete source-initiated enterprise push",
+          "ci: remove redundant workflow; duplicated by catalog and harness validation",
+          "ci: remove redundant workflow; duplicated by catalog validation",
+          "ci: add weekday 8AM MYT PAT-gated cross-repo PR sync",
+          "ci: publish complete SDLC Library source ZIP and SHA-256 on main",
+          "ci(library): v1.1.15 approved-runner CI and manual enterprise sync",
+          "ci: remove non-release workflow catalog-validation.yml",
+          "ci: remove non-release workflow check-cross-repo-access.yml",
+          "ci: remove non-release workflow harness-validation.yml",
+          "ci: remove non-release workflow sync-to-aia-pr.yml",
+          "chore(library): reset version and release history to v0.0.0 [reset-legacy-releases]"
+        ],
+        "Fixes": [
+          "fix(harness): normalize CRLF skill frontmatter during Windows validation",
+          "fix(validation): verify pinned library hashes across Windows CRLF checkouts",
+          "docs(library): fix SortableJS README paragraph breaks",
+          "fix: verify library assets and starter builds"
+        ],
+        "Documentation": [
+          "docs: align SDLC library README version with catalog v1.1.15"
+        ]
+      }
     },
     {
       "source_sha": "b788e358e0bbd227470d11300427a76282c63f74",
       "tags": [
         "v0.0.0-source-build.15"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.0-source-build.15",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-20T23:56:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.0-source-build.15"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "b788e358e0bbd227470d11300427a76282c63f74",
-          "date": "2026-11-20T23:55:42Z",
+          "date": "2026-11-21T07:55:42+08:00",
           "subject": "fix(ci): supply explicit repository context for release cleanup"
         }
       ],
       "changes": [
         "fix(ci): supply explicit repository context for release cleanup"
-      ]
+      ],
+      "changes_by_category": {
+        "Fixes": [
+          "fix(ci): supply explicit repository context for release cleanup"
+        ]
+      }
     },
     {
       "source_sha": "11b546ac9b4b352e6c74bff0461ed1647a68adc8",
       "tags": [
         "v0.0.0-source-build.16"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.0-source-build.16",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-20T23:57:42Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.0-source-build.16"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "11b546ac9b4b352e6c74bff0461ed1647a68adc8",
-          "date": "2026-11-20T23:56:52Z",
+          "date": "2026-11-21T07:56:52+08:00",
           "subject": "chore(library): execute corrected v0.0.0 release purge [reset-legacy-releases]"
         }
       ],
       "changes": [
         "chore(library): execute corrected v0.0.0 release purge [reset-legacy-releases]"
-      ]
+      ],
+      "changes_by_category": {
+        "Build, testing and maintenance": [
+          "chore(library): execute corrected v0.0.0 release purge [reset-legacy-releases]"
+        ]
+      }
     },
     {
       "source_sha": "fa8ee447128bb8fe7dbada0b24cf61821ebedeb3",
       "tags": [
         "v0.0.0-source-build.18"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.0-source-build.18",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-20T23:59:45Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.0-source-build.18"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "fa8ee447128bb8fe7dbada0b24cf61821ebedeb3",
-          "date": "2026-11-20T23:58:59Z",
+          "date": "2026-11-21T07:58:59+08:00",
           "subject": "perf(library): remove 1.1 MiB unused design previews"
         }
       ],
       "changes": [
         "perf(library): remove 1.1 MiB unused design previews"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "perf(library): remove 1.1 MiB unused design previews"
+        ]
+      }
     },
     {
       "source_sha": "9b46f203ca5c2b0ce74b5adffbfe22f0656ac5d8",
       "tags": [
         "v0.0.0-source-build.20"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.0-source-build.20",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-21T00:02:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.0-source-build.20"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "9b46f203ca5c2b0ce74b5adffbfe22f0656ac5d8",
-          "date": "2026-11-21T00:01:33Z",
+          "date": "2026-11-21T08:01:33+08:00",
           "subject": "feat(library): overwrite RELEASE.md on every version update"
         }
       ],
       "changes": [
         "feat(library): overwrite RELEASE.md on every version update"
-      ]
+      ],
+      "changes_by_category": {
+        "Features": [
+          "feat(library): overwrite RELEASE.md on every version update"
+        ]
+      }
     },
     {
       "source_sha": "55ae6874e3ce22e0d30201b1e4499aa93f528155",
       "tags": [
         "v0.0.1-source-build.22"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.1-source-build.22",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-21T00:30:43Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.1-source-build.22"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "55ae6874e3ce22e0d30201b1e4499aa93f528155",
-          "date": "2026-11-21T00:30:00Z",
+          "date": "2026-11-21T08:30:00+08:00",
           "subject": "feat(library): add curated decision memory and v0.0.1"
         }
       ],
       "changes": [
         "feat(library): add curated decision memory and v0.0.1"
-      ]
+      ],
+      "changes_by_category": {
+        "Features": [
+          "feat(library): add curated decision memory and v0.0.1"
+        ]
+      }
     },
     {
       "source_sha": "e6eddc1e90c28a4f9a3107e817097d94367c5e5a",
       "tags": [
         "v0.0.2-source-build.24"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.2-source-build.24",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-21T00:46:15Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.2-source-build.24"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "e6eddc1e90c28a4f9a3107e817097d94367c5e5a",
-          "date": "2026-11-21T00:45:34Z",
+          "date": "2026-11-21T08:45:34+08:00",
           "subject": "fix(library): exclude source-only .memory from v0.0.2 archives"
         }
       ],
       "changes": [
         "fix(library): exclude source-only .memory from v0.0.2 archives"
-      ]
+      ],
+      "changes_by_category": {
+        "Fixes": [
+          "fix(library): exclude source-only .memory from v0.0.2 archives"
+        ]
+      }
     },
     {
       "source_sha": "74bb694ca2d9baad17feeb72a5745554be13ac49",
       "tags": [
         "v0.0.3-source-build.26"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.3-source-build.26",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-21T00:51:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.3-source-build.26"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "74bb694ca2d9baad17feeb72a5745554be13ac49",
-          "date": "2026-11-21T00:50:47Z",
+          "date": "2026-11-21T08:50:47+08:00",
           "subject": "test(library): validate v0.0.3 archive without memory"
         }
       ],
       "changes": [
         "test(library): validate v0.0.3 archive without memory"
-      ]
+      ],
+      "changes_by_category": {
+        "Build, testing and maintenance": [
+          "test(library): validate v0.0.3 archive without memory"
+        ]
+      }
     },
     {
       "source_sha": "f25dca222a4496d3a17370917ac70e1865f1ce22",
       "tags": [
         "v0.0.4-source-build.28"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.4-source-build.28",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-21T02:01:14Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.4-source-build.28"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "f25dca222a4496d3a17370917ac70e1865f1ce22",
-          "date": "2026-11-21T02:00:27Z",
+          "date": "2026-11-21T10:00:27+08:00",
           "subject": "docs(library): Git-only coding memory and unified ATGV error path v0.0.4"
         }
       ],
       "changes": [
         "docs(library): Git-only coding memory and unified ATGV error path v0.0.4"
-      ]
+      ],
+      "changes_by_category": {
+        "Documentation": [
+          "docs(library): Git-only coding memory and unified ATGV error path v0.0.4"
+        ]
+      }
     },
     {
       "source_sha": "913f8113f255e1df665e65b04d446a943835baea",
       "tags": [
         "v0.0.5-source-build.30"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.5-source-build.30",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-21T08:05:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.5-source-build.30"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "913f8113f255e1df665e65b04d446a943835baea",
-          "date": "2026-11-21T08:04:35Z",
+          "date": "2026-11-21T16:04:35+08:00",
           "subject": "feat: SDLC Library v0.0.5 all-role project context and next-action contracts"
         }
       ],
       "changes": [
         "feat: SDLC Library v0.0.5 all-role project context and next-action contracts"
-      ]
+      ],
+      "changes_by_category": {
+        "Features": [
+          "feat: SDLC Library v0.0.5 all-role project context and next-action contracts"
+        ]
+      }
     },
     {
       "source_sha": "0cf13eb5ca2151b0da41e7c980fc2b9169d4faf5",
       "tags": [
         "v0.0.6-source-build.33"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.6-source-build.33",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-21T13:14:51Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.6-source-build.33"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "0cf13eb5ca2151b0da41e7c980fc2b9169d4faf5",
-          "date": "2026-11-21T13:14:07Z",
+          "date": "2026-11-21T21:14:07+08:00",
           "subject": "Library v0.0.6: 18 role expertise memory and verified cross-role handoff policy"
         }
       ],
       "changes": [
         "Library v0.0.6: 18 role expertise memory and verified cross-role handoff policy"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Library v0.0.6: 18 role expertise memory and verified cross-role handoff policy"
+        ]
+      }
     },
     {
       "source_sha": "a5dd537e9915aaade05c624907f15f757a3b6e99",
       "tags": [
         "v0.0.7-source-build.35"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.7-source-build.35",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-23T10:32:47Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.7-source-build.35"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "a5dd537e9915aaade05c624907f15f757a3b6e99",
-          "date": "2026-11-23T10:32:08Z",
+          "date": "2026-11-23T18:32:08+08:00",
           "subject": "feat(library): release Git-tracked SDLC defaults v0.0.7"
         }
       ],
       "changes": [
         "feat(library): release Git-tracked SDLC defaults v0.0.7"
-      ]
+      ],
+      "changes_by_category": {
+        "Features": [
+          "feat(library): release Git-tracked SDLC defaults v0.0.7"
+        ]
+      }
     },
     {
       "source_sha": "59ee0854dbea6d386278837515e2521501a892d0",
       "tags": [
         "v0.0.8-source-build.38"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.8-source-build.38",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-24T02:53:42Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.8-source-build.38"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "59ee0854dbea6d386278837515e2521501a892d0",
-          "date": "2026-11-24T02:53:04Z",
+          "date": "2026-11-24T10:53:04+08:00",
           "subject": "feat: automate AIA Malaysia Library sync and release publishing (v0.0.8)"
         }
       ],
       "changes": [
         "feat: automate AIA Malaysia Library sync and release publishing (v0.0.8)"
-      ]
+      ],
+      "changes_by_category": {
+        "Features": [
+          "feat: automate AIA Malaysia Library sync and release publishing (v0.0.8)"
+        ]
+      }
     },
     {
       "source_sha": "db7a9413600b8c9fb5a6444ab3e6a9306c91b75c",
       "tags": [
         "v0.0.8-source-build.40"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.8-source-build.40",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-24T03:30:06Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.8-source-build.40"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "db7a9413600b8c9fb5a6444ab3e6a9306c91b75c",
-          "date": "2026-11-24T03:29:27Z",
+          "date": "2026-11-24T11:29:27+08:00",
           "subject": "chore: disable AIA Malaysia Library distribution workflows"
         }
       ],
       "changes": [
         "chore: disable AIA Malaysia Library distribution workflows"
-      ]
+      ],
+      "changes_by_category": {
+        "Build, testing and maintenance": [
+          "chore: disable AIA Malaysia Library distribution workflows"
+        ]
+      }
     },
     {
       "source_sha": "e0b1b384360ecae2c3bf4c268ed4ea188c229d8d",
       "tags": [
         "v0.0.9-source-build.41"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.9-source-build.41",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T06:42:28Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.9-source-build.41"
+        }
+      ],
       "commit_count": 4,
       "commits": [
         {
           "sha": "a2dc017e3840ed4e93e8809d1d5657e7f92cd988",
-          "date": "2026-11-24T13:32:50Z",
+          "date": "2026-11-24T21:32:50+08:00",
           "subject": "chore: remove obsolete one-time release reset workflow [skip ci]"
         },
         {
           "sha": "328ad5675445a13d52acca51fe9745344403bab3",
-          "date": "2026-11-24T13:38:34Z",
+          "date": "2026-11-24T21:38:34+08:00",
           "subject": "chore: add manual repository cleanup workflow [skip ci]"
         },
         {
           "sha": "2b0f3c1142944cc00214da01aba97fbc1e5e4b0e",
-          "date": "2026-11-24T13:38:50Z",
+          "date": "2026-11-24T21:38:50+08:00",
           "subject": "fix: recheck workflow run status before cleanup [skip ci]"
         },
         {
           "sha": "e0b1b384360ecae2c3bf4c268ed4ea188c229d8d",
-          "date": "2026-11-25T06:41:53Z",
+          "date": "2026-11-25T14:41:53+08:00",
           "subject": "fix(library): support Python 3.9 checksum verification (v0.0.9)"
         }
       ],
@@ -397,211 +756,356 @@
         "chore: add manual repository cleanup workflow [skip ci]",
         "fix: recheck workflow run status before cleanup [skip ci]",
         "fix(library): support Python 3.9 checksum verification (v0.0.9)"
-      ]
+      ],
+      "changes_by_category": {
+        "Build, testing and maintenance": [
+          "chore: remove obsolete one-time release reset workflow [skip ci]",
+          "chore: add manual repository cleanup workflow [skip ci]"
+        ],
+        "Fixes": [
+          "fix: recheck workflow run status before cleanup [skip ci]",
+          "fix(library): support Python 3.9 checksum verification (v0.0.9)"
+        ]
+      }
     },
     {
       "source_sha": "3382ee79751885801d36ef665401197f2079836b",
       "tags": [
         "v0.0.10-source-build.42"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.10-source-build.42",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T08:09:39Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.10-source-build.42"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "3382ee79751885801d36ef665401197f2079836b",
-          "date": "2026-11-25T08:08:54Z",
+          "date": "2026-11-25T16:08:54+08:00",
           "subject": "fix: minimize React starter dependencies (v0.0.10)"
         }
       ],
       "changes": [
         "fix: minimize React starter dependencies (v0.0.10)"
-      ]
+      ],
+      "changes_by_category": {
+        "Fixes": [
+          "fix: minimize React starter dependencies (v0.0.10)"
+        ]
+      }
     },
     {
       "source_sha": "d29c83341d6c5c229bd926eb9f5336a70746bf78",
       "tags": [
         "v0.0.10-source-build.43"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.10-source-build.43",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T22:57:50Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.10-source-build.43"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "d29c83341d6c5c229bd926eb9f5336a70746bf78",
-          "date": "2026-11-25T22:57:16Z",
+          "date": "2026-11-26T06:57:16+08:00",
           "subject": "feat: build offline dependency packages for all five Windows stacks"
         }
       ],
       "changes": [
         "feat: build offline dependency packages for all five Windows stacks"
-      ]
+      ],
+      "changes_by_category": {
+        "Features": [
+          "feat: build offline dependency packages for all five Windows stacks"
+        ]
+      }
     },
     {
       "source_sha": "522cfa341575e900a0bf0fa52775d98b8ae1b980",
       "tags": [
         "v0.0.10-source-build.45"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.10-source-build.45",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T22:58:27Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.10-source-build.45"
+        }
+      ],
       "commit_count": 2,
       "commits": [
         {
           "sha": "cf5e9d8852821d7c66754e07134de43b93598335",
-          "date": "2026-11-25T22:57:25Z",
+          "date": "2026-11-26T06:57:25+08:00",
           "subject": "ci: generate five Windows x64 offline stack installers"
         },
         {
           "sha": "522cfa341575e900a0bf0fa52775d98b8ae1b980",
-          "date": "2026-11-25T22:57:36Z",
+          "date": "2026-11-26T06:57:36+08:00",
           "subject": "feat: import verified offline stack ZIPs into ATGV workspace cache"
         }
       ],
       "changes": [
         "ci: generate five Windows x64 offline stack installers",
         "feat: import verified offline stack ZIPs into ATGV workspace cache"
-      ]
+      ],
+      "changes_by_category": {
+        "Build, testing and maintenance": [
+          "ci: generate five Windows x64 offline stack installers"
+        ],
+        "Features": [
+          "feat: import verified offline stack ZIPs into ATGV workspace cache"
+        ]
+      }
     },
     {
       "source_sha": "a644a7c95b2c452c9d2853a6788b4fcb756257d3",
       "tags": [
         "v0.0.10-source-build.46"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.10-source-build.46",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T22:59:07Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.10-source-build.46"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "a644a7c95b2c452c9d2853a6788b4fcb756257d3",
-          "date": "2026-11-25T22:58:28Z",
+          "date": "2026-11-26T06:58:28+08:00",
           "subject": "fix: verify offline native restores and include installed module inventories"
         }
       ],
       "changes": [
         "fix: verify offline native restores and include installed module inventories"
-      ]
+      ],
+      "changes_by_category": {
+        "Fixes": [
+          "fix: verify offline native restores and include installed module inventories"
+        ]
+      }
     },
     {
       "source_sha": "bc4d152a8728b5352a14a18e5b480a16d4cec3fe",
       "tags": [
         "v0.0.11-source-build.50"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.50",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T22:59:44Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.50"
+        }
+      ],
       "commit_count": 4,
       "commits": [
         {
           "sha": "cda7c426e5df746b5525f31b91296082960a668e",
-          "date": "2026-11-25T22:58:52Z",
+          "date": "2026-11-26T06:58:52+08:00",
           "subject": "release: document Library v0.0.11 offline stack packages"
         },
         {
           "sha": "2faebe66bfd4c2d878778050d64c4ad20828c295",
-          "date": "2026-11-25T22:58:55Z",
+          "date": "2026-11-26T06:58:55+08:00",
           "subject": "release: document Library v0.0.11 offline stack packages"
         },
         {
           "sha": "784d7a7ffccd8aa59c5ef1894d21d3ba4d690ee6",
-          "date": "2026-11-25T22:58:58Z",
+          "date": "2026-11-26T06:58:58+08:00",
           "subject": "release: document Library v0.0.11 offline stack packages"
         },
         {
           "sha": "bc4d152a8728b5352a14a18e5b480a16d4cec3fe",
-          "date": "2026-11-25T22:59:00Z",
+          "date": "2026-11-26T06:59:00+08:00",
           "subject": "release: document Library v0.0.11 offline stack packages"
         }
       ],
       "changes": [
         "release: document Library v0.0.11 offline stack packages"
-      ]
+      ],
+      "changes_by_category": {
+        "Build, testing and maintenance": [
+          "release: document Library v0.0.11 offline stack packages"
+        ]
+      }
     },
     {
       "source_sha": "a544f7160af532db476e1ad4a2dcacaa1d8919e3",
       "tags": [
         "v0.0.11-source-build.51"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.51",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T23:00:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.51"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "a544f7160af532db476e1ad4a2dcacaa1d8919e3",
-          "date": "2026-11-25T22:59:26Z",
+          "date": "2026-11-26T06:59:26+08:00",
           "subject": "docs: inventory all Windows x64-compatible npm lockfile entries for Library stacks"
         }
       ],
       "changes": [
         "docs: inventory all Windows x64-compatible npm lockfile entries for Library stacks"
-      ]
+      ],
+      "changes_by_category": {
+        "Documentation": [
+          "docs: inventory all Windows x64-compatible npm lockfile entries for Library stacks"
+        ]
+      }
     },
     {
       "source_sha": "80bfd7d2e6444999e2fa41df28047e4eecd56491",
       "tags": [
         "v0.0.11-source-build.53"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.53",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-25T23:10:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.53"
+        }
+      ],
       "commit_count": 2,
       "commits": [
         {
           "sha": "d4dbb1c5532e7ae4d2b1378a94c183562315a66f",
-          "date": "2026-11-25T23:09:08Z",
+          "date": "2026-11-26T07:09:08+08:00",
           "subject": "feat: build individual offline stack packages on independent Windows runners"
         },
         {
           "sha": "80bfd7d2e6444999e2fa41df28047e4eecd56491",
-          "date": "2026-11-25T23:09:19Z",
+          "date": "2026-11-26T07:09:19+08:00",
           "subject": "ci: trigger five parallel Windows builds and publish verified offline ZIPs"
         }
       ],
       "changes": [
         "feat: build individual offline stack packages on independent Windows runners",
         "ci: trigger five parallel Windows builds and publish verified offline ZIPs"
-      ]
+      ],
+      "changes_by_category": {
+        "Features": [
+          "feat: build individual offline stack packages on independent Windows runners"
+        ],
+        "Build, testing and maintenance": [
+          "ci: trigger five parallel Windows builds and publish verified offline ZIPs"
+        ]
+      }
     },
     {
       "source_sha": "5187a03fd4ca75d66b3a02bf2f37e7a4e1dcbc70",
       "tags": [
         "v0.0.11-source-build.54"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.54",
+          "draft": false,
+          "prerelease": true,
+          "published_at": "2026-11-27T04:55:36Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.54"
+        }
+      ],
       "commit_count": 2,
       "commits": [
         {
           "sha": "247e2aee32015a8501ea5abc4473ee6a19c64f6b",
-          "date": "2026-11-27T03:25:25Z",
+          "date": "2026-11-27T11:25:25+08:00",
           "subject": "docs: align stack readiness with current catalog version [skip ci]"
         },
         {
           "sha": "5187a03fd4ca75d66b3a02bf2f37e7a4e1dcbc70",
-          "date": "2026-11-27T04:55:02Z",
+          "date": "2026-11-27T12:55:02+08:00",
           "subject": "Clean obsolete validation report and generated dependency inventory; preserve Library version"
         }
       ],
       "changes": [
         "docs: align stack readiness with current catalog version [skip ci]",
         "Clean obsolete validation report and generated dependency inventory; preserve Library version"
-      ]
+      ],
+      "changes_by_category": {
+        "Documentation": [
+          "docs: align stack readiness with current catalog version [skip ci]"
+        ],
+        "Updates": [
+          "Clean obsolete validation report and generated dependency inventory; preserve Library version"
+        ]
+      }
     },
     {
       "source_sha": "7a56208ceeee549766069f65280da16715223093",
       "tags": [
         "v0.0.11-source-build.55"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.55",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-27T04:59:55Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.55"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "7a56208ceeee549766069f65280da16715223093",
-          "date": "2026-11-27T04:59:21Z",
+          "date": "2026-11-27T12:59:21+08:00",
           "subject": "Keep release title at unchanged version for every verified main build"
         }
       ],
       "changes": [
         "Keep release title at unchanged version for every verified main build"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Keep release title at unchanged version for every verified main build"
+        ]
+      }
     },
     {
       "source_sha": "744f63b3da6a01a0668226ec9dc2ecdbd0f635d1",
@@ -673,19 +1177,488 @@
         "v0.0.11-source-build.20261128220528606257",
         "v0.0.11-source-build.56"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.20261127054953265159",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-27T05:50:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261127054953265159"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261127060539902551",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-27T06:05:45Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261127060539902551"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261127061612303903",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-27T06:16:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261127061612303903"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128072559471497",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T07:26:01Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128072559471497"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128073552585462",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T07:35:54Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128073552585462"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128080544912889",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T08:05:46Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128080544912889"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128081549819675",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T08:15:51Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128081549819675"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128082540362823",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T08:25:42Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128082540362823"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128083531638154",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T08:35:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128083531638154"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128084516224176",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T08:45:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128084516224176"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128085506297455",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T08:55:08Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128085506297455"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128090509470150",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T09:05:11Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128090509470150"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128091521514309",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T09:15:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128091521514309"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128092522671843",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T09:25:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128092522671843"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128093602154876",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T09:36:04Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128093602154876"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128094530981049",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T09:45:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128094530981049"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128095518487581",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T09:55:20Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128095518487581"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128100617984718",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T10:06:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128100617984718"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128101620334647",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T10:16:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128101620334647"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128102601186198",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T10:26:03Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128102601186198"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128103601381400",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T10:36:03Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128103601381400"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128104554202368",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T10:45:56Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128104554202368"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128105602580866",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T10:56:04Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128105602580866"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128114527580105",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T11:45:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128114527580105"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128120513527870",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T12:05:15Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128120513527870"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128121528080666",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T12:15:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128121528080666"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128122520361828",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T12:25:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128122520361828"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128123613944531",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T12:36:15Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128123613944531"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128124620165214",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T12:46:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128124620165214"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128130553570523",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T13:05:55Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128130553570523"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128131538316971",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T13:15:40Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128131538316971"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128132517743695",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T13:25:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128132517743695"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128135513931733",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T13:55:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128135513931733"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128140539784383",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T14:05:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128140539784383"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128144519011680",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T14:45:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128144519011680"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128145516188390",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T14:55:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128145516188390"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128150523911073",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T15:05:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128150523911073"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128151522008031",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T15:15:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128151522008031"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128152527268262",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T15:25:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128152527268262"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128153527701375",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T15:35:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128153527701375"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128154528279103",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T15:45:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128154528279103"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128155519083903",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T15:55:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128155519083903"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128160525389729",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T16:05:27Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128160525389729"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128161524551246",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T16:15:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128161524551246"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128162535546178",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T16:25:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128162535546178"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128163540969367",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T16:35:42Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128163540969367"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128164513689351",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T16:45:15Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128164513689351"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128165520921141",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T16:55:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128165520921141"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128170530855932",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T17:05:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128170530855932"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128171535965402",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T17:15:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128171535965402"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128172522790261",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T17:25:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128172522790261"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128173527121055",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T17:35:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128173527121055"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128174540059033",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T17:45:42Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128174540059033"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128180532277997",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T18:05:34Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128180532277997"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128181525888806",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T18:15:28Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128181525888806"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128182515825020",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T18:25:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128182515825020"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128183524532911",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T18:35:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128183524532911"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128184517022569",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T18:45:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128184517022569"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128185520198662",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T18:55:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128185520198662"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128192539735555",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T19:25:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128192539735555"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128193526420323",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T19:35:28Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128193526420323"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128205534089471",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T20:55:36Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128205534089471"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128210532075054",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T21:05:34Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128210532075054"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128212559531266",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T21:26:01Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128212559531266"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128220528606257",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T22:05:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128220528606257"
+        },
+        {
+          "tag": "v0.0.11-source-build.56",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-27T05:41:55Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.56"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "744f63b3da6a01a0668226ec9dc2ecdbd0f635d1",
-          "date": "2026-11-27T05:41:01Z",
+          "date": "2026-11-27T13:41:01+08:00",
           "subject": "Retry Windows SQLite integration test cleanup after closing native handles"
         }
       ],
       "changes": [
         "Retry Windows SQLite integration test cleanup after closing native handles"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Retry Windows SQLite integration test cleanup after closing native handles"
+        ]
+      }
     },
     {
       "source_sha": "c317d7f2637374e8d33de7090b538e20b9297aa7",
@@ -771,78 +1744,674 @@
         "v0.0.11-source-build.20261129212519037560",
         "v0.0.11-source-build.61"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.20261128225528318555",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T22:55:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128225528318555"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128230530550370",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T23:05:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128230530550370"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128231558401369",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T23:16:00Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128231558401369"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128232546108048",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T23:25:47Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128232546108048"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128233541035581",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T23:35:42Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128233541035581"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128234516646546",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T23:45:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128234516646546"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261128235515072672",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T23:55:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261128235515072672"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129000524714949",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T00:05:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129000524714949"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129001514750406",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T00:15:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129001514750406"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129002519274656",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T00:25:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129002519274656"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129003512074399",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T00:35:14Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129003512074399"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129004521160837",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T00:45:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129004521160837"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129005505573183",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T00:55:07Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129005505573183"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129010508716863",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T01:05:10Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129010508716863"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129011514606879",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T01:15:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129011514606879"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129012512190085",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T01:25:14Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129012512190085"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129013517746787",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T01:35:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129013517746787"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129014507145158",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T01:45:09Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129014507145158"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129015513711858",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T01:55:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129015513711858"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129020513877256",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T02:05:15Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129020513877256"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129021516417952",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T02:15:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129021516417952"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129034508442560",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T03:45:10Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129034508442560"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129035504737112",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T03:55:06Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129035504737112"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129045519448328",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T04:55:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129045519448328"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129053512724106",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T05:35:14Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129053512724106"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129054515051176",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T05:45:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129054515051176"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129055516330740",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T05:55:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129055516330740"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129061514663997",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T06:15:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129061514663997"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129062509259178",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T06:25:11Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129062509259178"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129063615410176",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T06:36:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129063615410176"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129071518106584",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T07:15:20Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129071518106584"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129072522703216",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T07:25:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129072522703216"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129073524009250",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T07:35:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129073524009250"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129075513740965",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T07:55:15Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129075513740965"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129080523967858",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T08:05:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129080523967858"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129081519151890",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T08:15:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129081519151890"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129084518428239",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T08:45:20Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129084518428239"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129092514909953",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T09:25:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129092514909953"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129093541289935",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T09:35:43Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129093541289935"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129103521950392",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T10:35:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129103521950392"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129104519398405",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T10:45:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129104519398405"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129105539941869",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T10:55:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129105539941869"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129110546843344",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T11:05:48Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129110546843344"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129111533347476",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T11:15:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129111533347476"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129112544300363",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T11:25:46Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129112544300363"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129113555584916",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T11:35:57Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129113555584916"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129114539360089",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T11:45:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129114539360089"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129115527808120",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T11:55:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129115527808120"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129120544585417",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T12:05:46Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129120544585417"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129121535263398",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T12:15:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129121535263398"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129133515854496",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T13:35:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129133515854496"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129140524475129",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T14:05:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129140524475129"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129142518428707",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T14:25:20Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129142518428707"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129143523439780",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T14:35:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129143523439780"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129144538988834",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T14:45:40Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129144538988834"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129145536387021",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T14:55:38Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129145536387021"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129150550455527",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T15:05:52Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129150550455527"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129154538329610",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T15:45:40Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129154538329610"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129180525220749",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T18:05:27Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129180525220749"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129181521135551",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T18:15:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129181521135551"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129182520881629",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T18:25:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129182520881629"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129183527068264",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T18:35:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129183527068264"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129184527573682",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T18:45:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129184527573682"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129185515337615",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T18:55:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129185515337615"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129190529786012",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T19:05:31Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129190529786012"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129191523609259",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T19:15:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129191523609259"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129192529022421",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T19:25:31Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129192529022421"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129193525003170",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T19:35:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129193525003170"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129194557860033",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T19:46:00Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129194557860033"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129195536715531",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T19:55:38Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129195536715531"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129200522830998",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T20:05:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129200522830998"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129201521035920",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T20:15:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129201521035920"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129202522445660",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T20:25:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129202522445660"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129203522992403",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T20:35:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129203522992403"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129204542018856",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T20:45:43Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129204542018856"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129205510321578",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T20:55:12Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129205510321578"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129210517437147",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:05:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129210517437147"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129211516659493",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:15:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129211516659493"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129212519037560",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:25:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129212519037560"
+        },
+        {
+          "tag": "v0.0.11-source-build.61",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-28T22:17:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.61"
+        }
+      ],
       "commit_count": 5,
       "commits": [
         {
           "sha": "64015f15b945dca02603a707cc4534cd171cf17d",
-          "date": "2026-11-28T22:16:13Z",
+          "date": "2026-11-29T06:16:13+08:00",
           "subject": "Document restored online stack dependency installation"
         },
         {
           "sha": "7750d371cf1328468449d5b261b669fc0fa5e459",
-          "date": "2026-11-28T22:16:15Z",
+          "date": "2026-11-29T06:16:15+08:00",
           "subject": "Document restored online stack dependency installation"
         },
         {
           "sha": "e25c3a50b78e0cf18a5d961f35ccf2b2a50bd195",
-          "date": "2026-11-28T22:16:18Z",
+          "date": "2026-11-29T06:16:18+08:00",
           "subject": "Retire obsolete Windows offline dependency provisioning"
         },
         {
           "sha": "b8c2a25dd35d252efd46ec37f061a6f5961a00d0",
-          "date": "2026-11-28T22:16:20Z",
+          "date": "2026-11-29T06:16:20+08:00",
           "subject": "Retire obsolete Windows offline dependency provisioning"
         },
         {
           "sha": "c317d7f2637374e8d33de7090b538e20b9297aa7",
-          "date": "2026-11-28T22:16:22Z",
+          "date": "2026-11-29T06:16:22+08:00",
           "subject": "Retire obsolete Windows offline dependency provisioning"
         }
       ],
       "changes": [
         "Document restored online stack dependency installation",
         "Retire obsolete Windows offline dependency provisioning"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Document restored online stack dependency installation",
+          "Retire obsolete Windows offline dependency provisioning"
+        ]
+      }
     },
     {
       "source_sha": "3476e755c69f815bfe83383613a1fe6fdf2a23c7",
       "tags": [
         "v0.0.11-source-build.62"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.62",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:26:57Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.62"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "3476e755c69f815bfe83383613a1fe6fdf2a23c7",
-          "date": "2026-11-29T21:26:22Z",
+          "date": "2026-11-30T05:26:22+08:00",
           "subject": "docs: add developer onboarding manual"
         }
       ],
       "changes": [
         "docs: add developer onboarding manual"
-      ]
+      ],
+      "changes_by_category": {
+        "Documentation": [
+          "docs: add developer onboarding manual"
+        ]
+      }
     },
     {
       "source_sha": "bb99fb125d981590196d3f10b803a980b06ec5dc",
       "tags": [
         "v0.0.11-source-build.63"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.63",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:27:49Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.63"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "bb99fb125d981590196d3f10b803a980b06ec5dc",
-          "date": "2026-11-29T21:27:15Z",
+          "date": "2026-11-30T05:27:15+08:00",
           "subject": "style: format source and document function purpose"
         }
       ],
       "changes": [
         "style: format source and document function purpose"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "style: format source and document function purpose"
+        ]
+      }
     },
     {
       "source_sha": "e72dc303d730f6365ec879f481219cd5a90f01de",
@@ -878,19 +2447,236 @@
         "v0.0.11-source-build.20261130024524525781",
         "v0.0.11-source-build.64"
       ],
-      "status": "tagged",
-      "github_releases": [],
+      "status": "published",
+      "platform_publications": [],
+      "github_releases": [
+        {
+          "tag": "v0.0.11-source-build.20261129213521381772",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:35:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129213521381772"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129214518291886",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:45:20Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129214518291886"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129215510452600",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:55:12Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129215510452600"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129220515885011",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T22:05:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129220515885011"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129221531906429",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T22:15:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129221531906429"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129222517673417",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T22:25:19Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129222517673417"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129223523905358",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T22:35:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129223523905358"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129224520052196",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T22:45:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129224520052196"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129225515325857",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T22:55:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129225515325857"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129230518480636",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T23:05:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129230518480636"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129231515249273",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T23:15:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129231515249273"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129232515167185",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T23:25:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129232515167185"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129233519885789",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T23:35:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129233519885789"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129234518808592",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T23:45:20Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129234518808592"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261129235511480975",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T23:55:13Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261129235511480975"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130000530038145",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T00:05:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130000530038145"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130001512489716",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T00:15:14Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130001512489716"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130002520115523",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T00:25:22Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130002520115523"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130003524538190",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T00:35:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130003524538190"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130004533182714",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T00:45:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130004533182714"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130005522602614",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T00:55:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130005522602614"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130010514118867",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T01:05:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130010514118867"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130011521390591",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T01:15:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130011521390591"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130012554745778",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T01:25:56Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130012554745778"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130013529098509",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T01:35:31Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130013529098509"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130015510087999",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T01:55:11Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130015510087999"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130022539602640",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T02:25:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130022539602640"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130023524551209",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T02:35:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130023524551209"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130024524525781",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T02:45:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130024524525781"
+        },
+        {
+          "tag": "v0.0.11-source-build.64",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-29T21:28:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.64"
+        }
+      ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "e72dc303d730f6365ec879f481219cd5a90f01de",
-          "date": "2026-11-29T21:27:17Z",
+          "date": "2026-11-30T05:27:17+08:00",
           "subject": "style: format source and document function purpose"
         }
       ],
       "changes": [
         "style: format source and document function purpose"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "style: format source and document function purpose"
+        ]
+      }
     },
     {
       "source_sha": "fec7ada6c358eab451b7a07b1ce42a9866259c72",
@@ -1019,175 +2805,879 @@
         "v0.0.11-source-build.65"
       ],
       "status": "published",
+      "platform_publications": [],
       "github_releases": [
         {
-          "tag": "v0.0.11-source-build.65",
+          "tag": "v0.0.11-source-build.20261130030524306267",
           "draft": false,
-          "published_at": "2026-11-30T02:54:27Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.65"
+          "prerelease": false,
+          "published_at": "2026-11-30T03:05:26Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130030524306267"
         },
         {
-          "tag": "v0.0.11-source-build.20261201010547165058",
+          "tag": "v0.0.11-source-build.20261130031522691359",
           "draft": false,
-          "published_at": "2026-12-01T01:05:49Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201010547165058"
+          "prerelease": false,
+          "published_at": "2026-11-30T03:15:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130031522691359"
         },
         {
-          "tag": "v0.0.11-source-build.20261201005543768702",
+          "tag": "v0.0.11-source-build.20261130034522256649",
           "draft": false,
-          "published_at": "2026-12-01T00:55:45Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201005543768702"
+          "prerelease": false,
+          "published_at": "2026-11-30T03:45:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130034522256649"
         },
         {
-          "tag": "v0.0.11-source-build.20261201004548019666",
+          "tag": "v0.0.11-source-build.20261130040525702673",
           "draft": false,
-          "published_at": "2026-12-01T00:45:49Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201004548019666"
+          "prerelease": false,
+          "published_at": "2026-11-30T04:05:27Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130040525702673"
         },
         {
-          "tag": "v0.0.11-source-build.20261201002630961733",
+          "tag": "v0.0.11-source-build.20261130041527359338",
           "draft": false,
-          "published_at": "2026-12-01T00:26:33Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201002630961733"
+          "prerelease": false,
+          "published_at": "2026-11-30T04:15:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130041527359338"
         },
         {
-          "tag": "v0.0.11-source-build.20261201001642289406",
+          "tag": "v0.0.11-source-build.20261130042514247182",
           "draft": false,
-          "published_at": "2026-12-01T00:16:44Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201001642289406"
+          "prerelease": false,
+          "published_at": "2026-11-30T04:25:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130042514247182"
         },
         {
-          "tag": "v0.0.11-source-build.20261201000633052404",
+          "tag": "v0.0.11-source-build.20261130043509379369",
           "draft": false,
-          "published_at": "2026-12-01T00:06:35Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201000633052404"
+          "prerelease": false,
+          "published_at": "2026-11-30T04:35:11Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130043509379369"
         },
         {
-          "tag": "v0.0.11-source-build.20261130235530087406",
+          "tag": "v0.0.11-source-build.20261130044518355484",
           "draft": false,
-          "published_at": "2026-11-30T23:55:32Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130235530087406"
+          "prerelease": false,
+          "published_at": "2026-11-30T04:45:20Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130044518355484"
         },
         {
-          "tag": "v0.0.11-source-build.20261130234531692777",
+          "tag": "v0.0.11-source-build.20261130045511324361",
           "draft": false,
-          "published_at": "2026-11-30T23:45:33Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130234531692777"
+          "prerelease": false,
+          "published_at": "2026-11-30T04:55:13Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130045511324361"
         },
         {
-          "tag": "v0.0.11-source-build.20261130233601041695",
+          "tag": "v0.0.11-source-build.20261130050515961133",
           "draft": false,
-          "published_at": "2026-11-30T23:36:03Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130233601041695"
+          "prerelease": false,
+          "published_at": "2026-11-30T05:05:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130050515961133"
         },
         {
-          "tag": "v0.0.11-source-build.20261130232628226321",
+          "tag": "v0.0.11-source-build.20261130051507134818",
           "draft": false,
-          "published_at": "2026-11-30T23:26:30Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130232628226321"
+          "prerelease": false,
+          "published_at": "2026-11-30T05:15:09Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130051507134818"
         },
         {
-          "tag": "v0.0.11-source-build.20261130230603725264",
+          "tag": "v0.0.11-source-build.20261130052521988061",
           "draft": false,
-          "published_at": "2026-11-30T23:06:05Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130230603725264"
+          "prerelease": false,
+          "published_at": "2026-11-30T05:25:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130052521988061"
         },
         {
-          "tag": "v0.0.11-source-build.20261130224551609721",
+          "tag": "v0.0.11-source-build.20261130054516600177",
           "draft": false,
-          "published_at": "2026-11-30T22:45:53Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130224551609721"
+          "prerelease": false,
+          "published_at": "2026-11-30T05:45:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130054516600177"
         },
         {
-          "tag": "v0.0.11-source-build.20261130223622447420",
+          "tag": "v0.0.11-source-build.20261130055521312734",
           "draft": false,
-          "published_at": "2026-11-30T22:36:24Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130223622447420"
+          "prerelease": false,
+          "published_at": "2026-11-30T05:55:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130055521312734"
         },
         {
-          "tag": "v0.0.11-source-build.20261130222651545354",
+          "tag": "v0.0.11-source-build.20261130060541819998",
           "draft": false,
-          "published_at": "2026-11-30T22:26:53Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130222651545354"
+          "prerelease": false,
+          "published_at": "2026-11-30T06:05:43Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130060541819998"
         },
         {
-          "tag": "v0.0.11-source-build.20261130221653651520",
+          "tag": "v0.0.11-source-build.20261130062545664198",
           "draft": false,
-          "published_at": "2026-11-30T22:16:55Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130221653651520"
+          "prerelease": false,
+          "published_at": "2026-11-30T06:25:47Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130062545664198"
         },
         {
-          "tag": "v0.0.11-source-build.20261130220618845910",
+          "tag": "v0.0.11-source-build.20261130063526231403",
           "draft": false,
-          "published_at": "2026-11-30T22:06:21Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130220618845910"
+          "prerelease": false,
+          "published_at": "2026-11-30T06:35:28Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130063526231403"
         },
         {
-          "tag": "v0.0.11-source-build.20261130215611018948",
+          "tag": "v0.0.11-source-build.20261130064535215225",
           "draft": false,
-          "published_at": "2026-11-30T21:56:13Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130215611018948"
+          "prerelease": false,
+          "published_at": "2026-11-30T06:45:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130064535215225"
         },
         {
-          "tag": "v0.0.11-source-build.20261130214607904339",
+          "tag": "v0.0.11-source-build.20261130065548966732",
           "draft": false,
-          "published_at": "2026-11-30T21:46:10Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130214607904339"
+          "prerelease": false,
+          "published_at": "2026-11-30T06:55:50Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130065548966732"
         },
         {
-          "tag": "v0.0.11-source-build.20261130213643992965",
+          "tag": "v0.0.11-source-build.20261130070558422133",
           "draft": false,
-          "published_at": "2026-11-30T21:36:45Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130213643992965"
+          "prerelease": false,
+          "published_at": "2026-11-30T07:06:00Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130070558422133"
         },
         {
-          "tag": "v0.0.11-source-build.20261130212616241841",
+          "tag": "v0.0.11-source-build.20261130071537356563",
           "draft": false,
-          "published_at": "2026-11-30T21:26:18Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130212616241841"
+          "prerelease": false,
+          "published_at": "2026-11-30T07:15:39Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130071537356563"
         },
         {
-          "tag": "v0.0.11-source-build.20261130211627432361",
+          "tag": "v0.0.11-source-build.20261130072536832544",
           "draft": false,
-          "published_at": "2026-11-30T21:16:29Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130211627432361"
+          "prerelease": false,
+          "published_at": "2026-11-30T07:25:38Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130072536832544"
         },
         {
-          "tag": "v0.0.11-source-build.20261130210605043779",
+          "tag": "v0.0.11-source-build.20261130073532605000",
           "draft": false,
-          "published_at": "2026-11-30T21:06:07Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130210605043779"
+          "prerelease": false,
+          "published_at": "2026-11-30T07:35:34Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130073532605000"
         },
         {
-          "tag": "v0.0.11-source-build.20261130205614298574",
+          "tag": "v0.0.11-source-build.20261130074530270037",
           "draft": false,
-          "published_at": "2026-11-30T20:56:16Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130205614298574"
+          "prerelease": false,
+          "published_at": "2026-11-30T07:45:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130074530270037"
         },
         {
-          "tag": "v0.0.11-source-build.20261130204629501193",
+          "tag": "v0.0.11-source-build.20261130075528635261",
           "draft": false,
-          "published_at": "2026-11-30T20:46:31Z",
-          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130204629501193"
+          "prerelease": false,
+          "published_at": "2026-11-30T07:55:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130075528635261"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130081548156202",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T08:15:50Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130081548156202"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130082542134269",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T08:25:44Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130082542134269"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130090523115544",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T09:05:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130090523115544"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130091539702405",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T09:15:44Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130091539702405"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130092536317400",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T09:25:38Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130092536317400"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130093543604128",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T09:35:45Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130093543604128"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130094532590523",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T09:45:34Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130094532590523"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130095533202185",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T09:55:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130095533202185"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130100535265085",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T10:05:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130100535265085"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130101531622911",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T10:15:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130101531622911"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130102536113072",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T10:25:38Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130102536113072"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130103533515007",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T10:35:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130103533515007"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130104533229366",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T10:45:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130104533229366"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130105535305126",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T10:55:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130105535305126"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130110532810734",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T11:05:34Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130110532810734"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130111527210757",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T11:15:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130111527210757"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130112540075518",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T11:25:42Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130112540075518"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130113544868292",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T11:35:46Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130113544868292"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130114531914981",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T11:45:34Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130114531914981"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130115515913539",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T11:55:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130115515913539"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130120525186082",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T12:05:27Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130120525186082"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130121531746253",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T12:15:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130121531746253"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130122539264796",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T12:25:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130122539264796"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130123526301342",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T12:35:28Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130123526301342"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130124522577101",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T12:45:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130124522577101"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130125530080033",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T12:55:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130125530080033"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130130526903565",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T13:05:28Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130130526903565"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130131530585012",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T13:15:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130131530585012"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130132530208272",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T13:25:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130132530208272"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130133546216578",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T13:35:48Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130133546216578"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130134535369536",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T13:45:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130134535369536"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130135527239943",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T13:55:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130135527239943"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130140534272337",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T14:05:36Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130140534272337"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130141534692949",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T14:15:36Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130141534692949"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130142532108087",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T14:25:34Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130142532108087"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130143555644202",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T14:35:58Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130143555644202"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130144559057327",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T14:46:01Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130144559057327"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130145536541675",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T14:55:38Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130145536541675"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130150536953090",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T15:05:39Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130150536953090"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130151535609338",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T15:15:37Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130151535609338"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130152546221115",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T15:25:48Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130152546221115"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130153553370535",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T15:35:55Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130153553370535"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130154547195381",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T15:45:49Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130154547195381"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130155610361899",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T15:56:13Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130155610361899"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130160623527012",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T16:06:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130160623527012"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130161630071823",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T16:16:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130161630071823"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130162646462076",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T16:26:48Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130162646462076"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130163601870496",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T16:36:04Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130163601870496"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130164557780149",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T16:45:59Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130164557780149"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130165552467628",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T16:55:54Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130165552467628"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130170636347527",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T17:06:38Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130170636347527"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130171541748789",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T17:15:43Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130171541748789"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130172605327978",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T17:26:07Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130172605327978"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130173612832115",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T17:36:14Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130173612832115"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130174539399247",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T17:45:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130174539399247"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130175621067419",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T17:56:23Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130175621067419"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130180649892414",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T18:06:52Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130180649892414"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130181607678504",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T18:16:10Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130181607678504"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130182547945932",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T18:25:50Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130182547945932"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130183634654982",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T18:36:36Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130183634654982"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130184556044259",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T18:45:58Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130184556044259"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130185615955564",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T18:56:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130185615955564"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130190633214272",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T19:06:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130190633214272"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130191716630005",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T19:17:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130191716630005"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130192645259674",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T19:26:47Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130192645259674"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130193631744746",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T19:36:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130193631744746"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130194609677224",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T19:46:11Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130194609677224"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130195615867878",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T19:56:17Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130195615867878"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130200623000333",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T20:06:25Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130200623000333"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130201639789897",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T20:16:41Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130201639789897"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130202642196369",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T20:26:44Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130202642196369"
         },
         {
           "tag": "v0.0.11-source-build.20261130203629265252",
           "draft": false,
+          "prerelease": false,
           "published_at": "2026-11-30T20:36:31Z",
           "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130203629265252"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130204629501193",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T20:46:31Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130204629501193"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130205614298574",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T20:56:16Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130205614298574"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130210605043779",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T21:06:07Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130210605043779"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130211627432361",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T21:16:29Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130211627432361"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130212616241841",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T21:26:18Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130212616241841"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130213643992965",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T21:36:45Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130213643992965"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130214607904339",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T21:46:10Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130214607904339"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130215611018948",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T21:56:13Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130215611018948"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130220618845910",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T22:06:21Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130220618845910"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130221653651520",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T22:16:55Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130221653651520"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130222651545354",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T22:26:53Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130222651545354"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130223622447420",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T22:36:24Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130223622447420"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130224551609721",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T22:45:53Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130224551609721"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130230603725264",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T23:06:05Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130230603725264"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130232628226321",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T23:26:30Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130232628226321"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130233601041695",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T23:36:03Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130233601041695"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130234531692777",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T23:45:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130234531692777"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261130235530087406",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T23:55:32Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261130235530087406"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261201000633052404",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-12-01T00:06:35Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201000633052404"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261201001642289406",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-12-01T00:16:44Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201001642289406"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261201002630961733",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-12-01T00:26:33Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201002630961733"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261201004548019666",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-12-01T00:45:49Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201004548019666"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261201005543768702",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-12-01T00:55:45Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201005543768702"
+        },
+        {
+          "tag": "v0.0.11-source-build.20261201010547165058",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-12-01T01:05:49Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201010547165058"
+        },
+        {
+          "tag": "v0.0.11-source-build.65",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-11-30T02:54:27Z",
+          "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.65"
         }
       ],
       "commit_count": 1,
       "commits": [
         {
           "sha": "fec7ada6c358eab451b7a07b1ce42a9866259c72",
-          "date": "2026-11-30T02:53:52Z",
+          "date": "2026-11-30T10:53:52+08:00",
           "subject": "docs: remove development manuals from repository for offline distribution"
         }
       ],
       "changes": [
         "docs: remove development manuals from repository for offline distribution"
-      ]
+      ],
+      "changes_by_category": {
+        "Documentation": [
+          "docs: remove development manuals from repository for offline distribution"
+        ]
+      }
     },
     {
       "source_sha": "cd1a62393b07314b3a83d7fcc0ab91751c7d9365",
@@ -1195,10 +3685,12 @@
         "v0.0.11-source-build.66"
       ],
       "status": "published",
+      "platform_publications": [],
       "github_releases": [
         {
           "tag": "v0.0.11-source-build.66",
           "draft": false,
+          "prerelease": false,
           "published_at": "2026-12-01T03:49:15Z",
           "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.66"
         }
@@ -1207,13 +3699,18 @@
       "commits": [
         {
           "sha": "cd1a62393b07314b3a83d7fcc0ab91751c7d9365",
-          "date": "2026-12-01T03:48:31Z",
+          "date": "2026-12-01T11:48:31+08:00",
           "subject": "Isolate verified local Library release artifacts"
         }
       ],
       "changes": [
         "Isolate verified local Library release artifacts"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Isolate verified local Library release artifacts"
+        ]
+      }
     },
     {
       "source_sha": "911fbefdf2c39a6056dbbf260028320f38c50ad2",
@@ -1221,10 +3718,12 @@
         "v0.0.11-source-build.20261201010547165059"
       ],
       "status": "published",
+      "platform_publications": [],
       "github_releases": [
         {
           "tag": "v0.0.11-source-build.20261201010547165059",
           "draft": false,
+          "prerelease": false,
           "published_at": "2026-12-01T05:46:12Z",
           "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201010547165059"
         }
@@ -1233,19 +3732,25 @@
       "commits": [
         {
           "sha": "466cdc1d2212e35441b68f3d63dcf701a8a4b049",
-          "date": "2026-12-01T05:37:28Z",
+          "date": "2026-12-01T13:37:28+08:00",
           "subject": "Move verified builds and release publication to server shell"
         },
         {
           "sha": "911fbefdf2c39a6056dbbf260028320f38c50ad2",
-          "date": "2026-12-01T05:38:17Z",
+          "date": "2026-12-01T13:38:17+08:00",
           "subject": "Guard shell revision rollover and retired CI evidence"
         }
       ],
       "changes": [
         "Move verified builds and release publication to server shell",
         "Guard shell revision rollover and retired CI evidence"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Move verified builds and release publication to server shell",
+          "Guard shell revision rollover and retired CI evidence"
+        ]
+      }
     },
     {
       "source_sha": "0b8e72ae31a02912895c5061ca24f29aec988d75",
@@ -1253,10 +3758,12 @@
         "v0.0.11-source-build.20261201010547165060"
       ],
       "status": "published",
+      "platform_publications": [],
       "github_releases": [
         {
           "tag": "v0.0.11-source-build.20261201010547165060",
           "draft": false,
+          "prerelease": false,
           "published_at": "2026-12-03T23:00:57Z",
           "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.11-source-build.20261201010547165060"
         }
@@ -1265,17 +3772,17 @@
       "commits": [
         {
           "sha": "51fa2c0a4c25e53f2d666ae055fc9a5065596902",
-          "date": "2026-12-03T22:51:47Z",
+          "date": "2026-12-04T06:51:47+08:00",
           "subject": "Define dedicated expert personas for all eighteen SDLC roles"
         },
         {
           "sha": "ce386fe5b0a4c6a8d5682d6ef56820a346b70f06",
-          "date": "2026-12-03T22:53:37Z",
+          "date": "2026-12-04T06:53:37+08:00",
           "subject": "Register the role persona manifest in the skills catalog"
         },
         {
           "sha": "0b8e72ae31a02912895c5061ca24f29aec988d75",
-          "date": "2026-12-03T22:53:57Z",
+          "date": "2026-12-04T06:53:57+08:00",
           "subject": "Align BA skills with approved source and automatic BR publication policy"
         }
       ],
@@ -1283,7 +3790,14 @@
         "Define dedicated expert personas for all eighteen SDLC roles",
         "Register the role persona manifest in the skills catalog",
         "Align BA skills with approved source and automatic BR publication policy"
-      ]
+      ],
+      "changes_by_category": {
+        "Updates": [
+          "Define dedicated expert personas for all eighteen SDLC roles",
+          "Register the role persona manifest in the skills catalog",
+          "Align BA skills with approved source and automatic BR publication policy"
+        ]
+      }
     },
     {
       "source_sha": "d2409ba13430083b08aa166f701eecd9283a3c88",
@@ -1291,10 +3805,12 @@
         "v0.0.12-source-build.1"
       ],
       "status": "published",
+      "platform_publications": [],
       "github_releases": [
         {
           "tag": "v0.0.12-source-build.1",
           "draft": false,
+          "prerelease": false,
           "published_at": "2026-12-03T23:15:38Z",
           "url": "https://github.com/aidilazharo/tech-stacks-skills/releases/tag/v0.0.12-source-build.1"
         }
@@ -1303,177 +3819,177 @@
       "commits": [
         {
           "sha": "1c281cc13f4e5997b41253268dc364dca176c3c7",
-          "date": "2026-12-03T23:07:32Z",
+          "date": "2026-12-04T07:07:32+08:00",
           "subject": "docs(skills): curate reusable enterprise engineering practices"
         },
         {
           "sha": "a8fea6c0206072bf42b8e345414961c1129cff34",
-          "date": "2026-12-03T23:08:02Z",
+          "date": "2026-12-04T07:08:02+08:00",
           "subject": "feat(personas): enrich all eighteen roles with enterprise practices"
         },
         {
           "sha": "96f6384a9c7c3e7b91f86eebe8ace50449a6bbc2",
-          "date": "2026-12-03T23:08:27Z",
+          "date": "2026-12-04T07:08:27+08:00",
           "subject": "docs(skills): strengthen business-analyst enterprise guidance"
         },
         {
           "sha": "8a05ec654ccf360a60b5b08c540bc523c37724c7",
-          "date": "2026-12-03T23:08:30Z",
+          "date": "2026-12-04T07:08:30+08:00",
           "subject": "docs(skills): strengthen project-manager enterprise guidance"
         },
         {
           "sha": "2c38571ada29565ed4496e1b4748b5ea9ea602f1",
-          "date": "2026-12-03T23:08:33Z",
+          "date": "2026-12-04T07:08:33+08:00",
           "subject": "docs(skills): strengthen solution-architect enterprise guidance"
         },
         {
           "sha": "a1fe1813257d54a71033bf9a34025b891614b464",
-          "date": "2026-12-03T23:08:35Z",
+          "date": "2026-12-04T07:08:35+08:00",
           "subject": "docs(skills): strengthen ux-designer enterprise guidance"
         },
         {
           "sha": "b11669cbf1e1fcab409c9c55361f4864650ba716",
-          "date": "2026-12-03T23:08:38Z",
+          "date": "2026-12-04T07:08:38+08:00",
           "subject": "docs(skills): strengthen software-developer enterprise guidance"
         },
         {
           "sha": "3cde980bdb16fefb1a7b0789cfec412490123b49",
-          "date": "2026-12-03T23:08:41Z",
+          "date": "2026-12-04T07:08:41+08:00",
           "subject": "docs(skills): strengthen qa-engineer enterprise guidance"
         },
         {
           "sha": "2287532fdf7d3e18ed8b02f13ce58d850865e717",
-          "date": "2026-12-03T23:08:58Z",
+          "date": "2026-12-04T07:08:58+08:00",
           "subject": "docs(skills): strengthen uat-tester enterprise guidance"
         },
         {
           "sha": "87ddae4531cbee4d3665cba2fd57df0424ce365f",
-          "date": "2026-12-03T23:09:01Z",
+          "date": "2026-12-04T07:09:01+08:00",
           "subject": "docs(skills): strengthen product-owner enterprise guidance"
         },
         {
           "sha": "e581a7de8911c26aad9babc17952a1ccfabb9030",
-          "date": "2026-12-03T23:09:03Z",
+          "date": "2026-12-04T07:09:03+08:00",
           "subject": "docs(skills): strengthen scrum-master enterprise guidance"
         },
         {
           "sha": "279dad2c2a901a405120a46ee8ac641a5067e4d8",
-          "date": "2026-12-03T23:09:06Z",
+          "date": "2026-12-04T07:09:06+08:00",
           "subject": "docs(skills): strengthen security-engineer enterprise guidance"
         },
         {
           "sha": "a2018627e78a7e102a4e4ae46be7fa4a8c26aff8",
-          "date": "2026-12-03T23:09:08Z",
+          "date": "2026-12-04T07:09:08+08:00",
           "subject": "docs(skills): strengthen data-engineer enterprise guidance"
         },
         {
           "sha": "723e556dd89dfa39271d5558adfaaaf578f90651",
-          "date": "2026-12-03T23:09:11Z",
+          "date": "2026-12-04T07:09:11+08:00",
           "subject": "docs(skills): strengthen technical-writer enterprise guidance"
         },
         {
           "sha": "eb52ccf82897107db32aaaa44d2431d7e1b318e6",
-          "date": "2026-12-03T23:09:26Z",
+          "date": "2026-12-04T07:09:26+08:00",
           "subject": "docs(skills): strengthen operations-support enterprise guidance"
         },
         {
           "sha": "da738a4c3aebe5b651cf7950cb11a4caa4bfdeca",
-          "date": "2026-12-03T23:09:28Z",
+          "date": "2026-12-04T07:09:28+08:00",
           "subject": "docs(skills): strengthen release-manager enterprise guidance"
         },
         {
           "sha": "9364c8ab96a47df01011d45dd7ff0014303ccaf0",
-          "date": "2026-12-03T23:09:31Z",
+          "date": "2026-12-04T07:09:31+08:00",
           "subject": "docs(skills): strengthen technical-lead enterprise guidance"
         },
         {
           "sha": "732a878aea1fbf9ed5ced8fda89d7d07f3bbd0e5",
-          "date": "2026-12-03T23:09:34Z",
+          "date": "2026-12-04T07:09:34+08:00",
           "subject": "docs(skills): strengthen business-owner enterprise guidance"
         },
         {
           "sha": "626b3bf4bba465defffe52e9db828a6347a4064e",
-          "date": "2026-12-03T23:09:37Z",
+          "date": "2026-12-04T07:09:37+08:00",
           "subject": "docs(skills): strengthen ai-ml-engineer enterprise guidance"
         },
         {
           "sha": "b8a5f7bb958d3aa1f8b7435ffcaf00aaa21dcee7",
-          "date": "2026-12-03T23:09:40Z",
+          "date": "2026-12-04T07:09:40+08:00",
           "subject": "docs(skills): strengthen compliance-officer enterprise guidance"
         },
         {
           "sha": "932d00b3633a91cc696acc9ee74add4f4e985ab3",
-          "date": "2026-12-03T23:10:01Z",
+          "date": "2026-12-04T07:10:01+08:00",
           "subject": "docs(skills): strengthen dev-api-contract validation practices"
         },
         {
           "sha": "bdddfedc3e2d586dc5f80a39521291fb83d47883",
-          "date": "2026-12-03T23:10:04Z",
+          "date": "2026-12-04T07:10:04+08:00",
           "subject": "docs(skills): strengthen dev-tdd-plan validation practices"
         },
         {
           "sha": "2996fe3cce138315f17367c6ce45fe32b223ee9b",
-          "date": "2026-12-03T23:10:07Z",
+          "date": "2026-12-04T07:10:07+08:00",
           "subject": "docs(skills): strengthen dev-tdd-red validation practices"
         },
         {
           "sha": "469fa6a888af7289f668ffedc4196c3c4355742c",
-          "date": "2026-12-03T23:10:10Z",
+          "date": "2026-12-04T07:10:10+08:00",
           "subject": "docs(skills): strengthen dev-tdd-green validation practices"
         },
         {
           "sha": "0f8b2b37731cbcbcbaf19bcc77022d77b0790d85",
-          "date": "2026-12-03T23:10:13Z",
+          "date": "2026-12-04T07:10:13+08:00",
           "subject": "docs(skills): strengthen dev-tdd-refactor validation practices"
         },
         {
           "sha": "5df8eae9c633c651752850cf92276bb017e9167e",
-          "date": "2026-12-03T23:10:15Z",
+          "date": "2026-12-04T07:10:15+08:00",
           "subject": "docs(skills): strengthen dev-tdd-repair validation practices"
         },
         {
           "sha": "047afbaa159d05fa2e048844f8b5308d53560b8d",
-          "date": "2026-12-03T23:10:18Z",
+          "date": "2026-12-04T07:10:18+08:00",
           "subject": "docs(skills): strengthen dev-test-diagnostics validation practices"
         },
         {
           "sha": "fa5a2a4f6ef99f1c38b98febe75a71cda07ab824",
-          "date": "2026-12-03T23:10:29Z",
+          "date": "2026-12-04T07:10:29+08:00",
           "subject": "docs(skills): strengthen git-branch-management enterprise delivery guidance"
         },
         {
           "sha": "374800889f814342ec6ff916472ed2f0881910b3",
-          "date": "2026-12-03T23:10:32Z",
+          "date": "2026-12-04T07:10:32+08:00",
           "subject": "docs(skills): strengthen git-pull-request enterprise delivery guidance"
         },
         {
           "sha": "8fd5e38fdc719349ba1aa68f2996223c74bc4a44",
-          "date": "2026-12-03T23:10:35Z",
+          "date": "2026-12-04T07:10:35+08:00",
           "subject": "docs(skills): strengthen git-conflict-analysis enterprise delivery guidance"
         },
         {
           "sha": "c0ca24239244864b2c2d2c397be96a68617f614a",
-          "date": "2026-12-03T23:10:38Z",
+          "date": "2026-12-04T07:10:38+08:00",
           "subject": "docs(skills): strengthen git-release-management enterprise delivery guidance"
         },
         {
           "sha": "13037f3cc56c1b509f2348101ea6b1194b9c849b",
-          "date": "2026-12-03T23:11:24Z",
+          "date": "2026-12-04T07:11:24+08:00",
           "subject": "docs(catalog): register curated persona knowledge and bump metadata"
         },
         {
           "sha": "381b9798d68352711a7f3fea10adb2dfc1547320",
-          "date": "2026-12-03T23:11:27Z",
+          "date": "2026-12-04T07:11:27+08:00",
           "subject": "chore(catalog): synchronize library version"
         },
         {
           "sha": "2eda721d198ed1b710edd437c6b273266b39d565",
-          "date": "2026-12-03T23:11:29Z",
+          "date": "2026-12-04T07:11:29+08:00",
           "subject": "docs(catalog): document enterprise guidance resources"
         },
         {
           "sha": "d2409ba13430083b08aa166f701eecd9283a3c88",
-          "date": "2026-12-03T23:11:31Z",
+          "date": "2026-12-04T07:11:31+08:00",
           "subject": "docs(release): record curated persona and skills update"
         }
       ],
@@ -1513,7 +4029,52 @@
         "chore(catalog): synchronize library version",
         "docs(catalog): document enterprise guidance resources",
         "docs(release): record curated persona and skills update"
-      ]
+      ],
+      "changes_by_category": {
+        "Documentation": [
+          "docs(skills): curate reusable enterprise engineering practices",
+          "docs(skills): strengthen business-analyst enterprise guidance",
+          "docs(skills): strengthen project-manager enterprise guidance",
+          "docs(skills): strengthen solution-architect enterprise guidance",
+          "docs(skills): strengthen ux-designer enterprise guidance",
+          "docs(skills): strengthen software-developer enterprise guidance",
+          "docs(skills): strengthen qa-engineer enterprise guidance",
+          "docs(skills): strengthen uat-tester enterprise guidance",
+          "docs(skills): strengthen product-owner enterprise guidance",
+          "docs(skills): strengthen scrum-master enterprise guidance",
+          "docs(skills): strengthen security-engineer enterprise guidance",
+          "docs(skills): strengthen data-engineer enterprise guidance",
+          "docs(skills): strengthen technical-writer enterprise guidance",
+          "docs(skills): strengthen operations-support enterprise guidance",
+          "docs(skills): strengthen release-manager enterprise guidance",
+          "docs(skills): strengthen technical-lead enterprise guidance",
+          "docs(skills): strengthen business-owner enterprise guidance",
+          "docs(skills): strengthen ai-ml-engineer enterprise guidance",
+          "docs(skills): strengthen compliance-officer enterprise guidance",
+          "docs(skills): strengthen dev-api-contract validation practices",
+          "docs(skills): strengthen dev-tdd-plan validation practices",
+          "docs(skills): strengthen dev-tdd-red validation practices",
+          "docs(skills): strengthen dev-tdd-green validation practices",
+          "docs(skills): strengthen dev-tdd-refactor validation practices",
+          "docs(skills): strengthen dev-test-diagnostics validation practices",
+          "docs(skills): strengthen git-branch-management enterprise delivery guidance",
+          "docs(skills): strengthen git-pull-request enterprise delivery guidance",
+          "docs(skills): strengthen git-conflict-analysis enterprise delivery guidance",
+          "docs(skills): strengthen git-release-management enterprise delivery guidance",
+          "docs(catalog): register curated persona knowledge and bump metadata",
+          "docs(catalog): document enterprise guidance resources",
+          "docs(release): record curated persona and skills update"
+        ],
+        "Features": [
+          "feat(personas): enrich all eighteen roles with enterprise practices"
+        ],
+        "Fixes": [
+          "docs(skills): strengthen dev-tdd-repair validation practices"
+        ],
+        "Build, testing and maintenance": [
+          "chore(catalog): synchronize library version"
+        ]
+      }
     }
   ],
   "unreleased": {
@@ -1521,13 +4082,20 @@
     "commits": [
       {
         "sha": "49c46120256c2ebbcfb846c2c6e1a849597de8d2",
-        "date": "2026-12-05T15:24:16Z",
+        "date": "2026-12-05T23:24:16+08:00",
         "subject": "Add source-only implementation and verification backlog"
       }
     ],
     "changes": [
       "Add source-only implementation and verification backlog"
-    ]
+    ],
+    "changes_by_category": {
+      "Features": [
+        "Add source-only implementation and verification backlog"
+      ]
+    }
   },
-  "draft_releases": []
+  "draft_releases": [],
+  "unresolved_releases": [],
+  "noncommit_tags": []
 }
