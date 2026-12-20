@@ -5,13 +5,19 @@ Repository: `aidilazharo/tech-stacks-skills`
 Generated from Git ancestry. Published means a GitHub release exists; tagged or draft is not proof of deployment.
 Schoolday platform markers are listed separately and do not imply store approval.
 
-Tracked source commits: **119**. Release groups: **34**.
+Tracked source commits: **122**. Release groups: **34**.
 
 ## Unreleased
 
 ### Features
 
 - Add source-only implementation and verification backlog
+- Add development model fields to task tracking
+- Add model commit and task context fields to backlog
+
+### Updates
+
+- Standardize task execution tracking fields
 
 ## v0.0.12-source-build.1
 
