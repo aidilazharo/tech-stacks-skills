@@ -55,7 +55,10 @@
         "testPlan": null,
         "testErrorLogs": null,
         "modelsUsed": null,
-        "modelHistory": null
+        "modelHistory": null,
+        "latestTaskCommit": null,
+        "appArea": "quality",
+        "taskSummary": "Verify Library catalog, starter builds and archive integrity"
       }
     },
     {
@@ -93,7 +96,10 @@
         "testPlan": null,
         "testErrorLogs": null,
         "modelsUsed": null,
-        "modelHistory": null
+        "modelHistory": null,
+        "latestTaskCommit": null,
+        "appArea": "quality",
+        "taskSummary": "Reconcile Library-specific server and approved user issues"
       }
     },
     {
@@ -131,7 +137,10 @@
         "testPlan": null,
         "testErrorLogs": null,
         "modelsUsed": null,
-        "modelHistory": null
+        "modelHistory": null,
+        "latestTaskCommit": null,
+        "appArea": "quality",
+        "taskSummary": "Audit role persona and skill catalog coverage"
       }
     }
   ],
@@ -149,6 +158,9 @@
     "testPlan": null,
     "testErrorLogs": null,
     "modelsUsed": null,
-    "modelHistory": null
+    "modelHistory": null,
+    "latestTaskCommit": null,
+    "appArea": null,
+    "taskSummary": null
   }
 }
