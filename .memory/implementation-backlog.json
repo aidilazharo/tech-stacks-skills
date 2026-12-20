@@ -53,7 +53,9 @@
         "attemptStatus": "not_observed",
         "developmentPlan": null,
         "testPlan": null,
-        "testErrorLogs": null
+        "testErrorLogs": null,
+        "modelsUsed": null,
+        "modelHistory": null
       }
     },
     {
@@ -89,7 +91,9 @@
         "attemptStatus": "not_observed",
         "developmentPlan": null,
         "testPlan": null,
-        "testErrorLogs": null
+        "testErrorLogs": null,
+        "modelsUsed": null,
+        "modelHistory": null
       }
     },
     {
@@ -125,8 +129,26 @@
         "attemptStatus": "not_observed",
         "developmentPlan": null,
         "testPlan": null,
-        "testErrorLogs": null
+        "testErrorLogs": null,
+        "modelsUsed": null,
+        "modelHistory": null
       }
     }
-  ]
+  ],
+  "executionTemplate": {
+    "schema": 1,
+    "taskId": null,
+    "startedAt": null,
+    "endedAt": null,
+    "attemptCount": null,
+    "attemptCountSince": null,
+    "lastAttemptStartedAt": null,
+    "lastAttemptEndedAt": null,
+    "attemptStatus": "not_observed",
+    "developmentPlan": null,
+    "testPlan": null,
+    "testErrorLogs": null,
+    "modelsUsed": null,
+    "modelHistory": null
+  }
 }
