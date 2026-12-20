@@ -4,7 +4,7 @@
   "branch": "main",
   "history_complete": true,
   "scope": "All commits reachable from main or commit tags; self-generated ledger commits excluded; unmerged untagged branches excluded.",
-  "total_commit_count": 122,
+  "total_commit_count": 123,
   "releases": [
     {
       "source_sha": "7de2b90eb9de2f9506b5a5cc2b72e2342dece00b",
@@ -4078,7 +4078,7 @@
     }
   ],
   "unreleased": {
-    "commit_count": 4,
+    "commit_count": 5,
     "commits": [
       {
         "sha": "49c46120256c2ebbcfb846c2c6e1a849597de8d2",
@@ -4099,13 +4099,19 @@
         "sha": "b49045983a423ee39d17696f2739a2fc5eaf5554",
         "date": "2026-12-20T12:14:42+08:00",
         "subject": "Add model commit and task context fields to backlog"
+      },
+      {
+        "sha": "462da44704965d09fae9c493946b69ce5284fb4f",
+        "date": "2026-12-20T19:22:40+08:00",
+        "subject": "chore: clear implementation backlog"
       }
     ],
     "changes": [
       "Add source-only implementation and verification backlog",
       "Standardize task execution tracking fields",
       "Add development model fields to task tracking",
-      "Add model commit and task context fields to backlog"
+      "Add model commit and task context fields to backlog",
+      "chore: clear implementation backlog"
     ],
     "changes_by_category": {
       "Features": [
@@ -4115,6 +4121,9 @@
       ],
       "Updates": [
         "Standardize task execution tracking fields"
+      ],
+      "Build, testing and maintenance": [
+        "chore: clear implementation backlog"
       ]
     }
   },
